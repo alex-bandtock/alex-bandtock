@@ -14,9 +14,6 @@ Outside my day job, I volunteer time to help registered charities and community 
 
 If your charity could use a hand, read more at **[www.bandtock.co.uk](https://www.bandtock.co.uk/)** or send a short note via **[www.bandtock.co.uk/#enquiry](https://www.bandtock.co.uk/#enquiry)**.
 
-## Technical focus
-
-Cloud architecture, WCAG web accessibility, platform engineering, Java, Quarkus, TypeScript, Next.js, Kubernetes, and practical AI.
 
 ## Links
 
